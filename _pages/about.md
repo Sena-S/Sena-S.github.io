@@ -15,3 +15,7 @@ I am interested in non-trivial phenomena and universal mathematical structures i
 
 - Topology in Physics
 - Magnetism
+
+## Friend's Pages
+
+- [akari0koutya](https://akari0koutya.com)
