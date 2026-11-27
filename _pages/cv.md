@@ -43,3 +43,9 @@ Activities
   * 参加：[伊計島セミナー2022](https://seminar.npo-tsubasa.jp/island2022/)
   * スタッフ：[第46回数理の翼夏季セミナー](https://seminar.npo-tsubasa.jp/46/)，[第45回数理の翼夏季セミナー](https://seminar.npo-tsubasa.jp/45/)
   * 夜ゼミ講師：[数理の翼カフェ2026](https://seminar.npo-tsubasa.jp/cafe2026/)，[数理の翼カフェ2025](https://seminar.npo-tsubasa.jp/cafe2025/)，[数理の翼サロン2024](https://seminar.npo-tsubasa.jp/salon2024/)
+
+Media
+======
+* May.2026 GIA Official note「[【2026コーチ紹介】正解のない問いに向き合う力を。ソリューションコース・鈴木瀬那コーチ](https://note.com/g_i_academy/n/n7770389cda3e)」
+* Apr.2025 GIA Official note「[【コーチ紹介】世界大会を経験！鈴木瀬那コーチがGIAでサポート！](https://note.com/g_i_academy/n/nf002d8c13e9d)」
+* Nov.2022 NIKKEI「[中高生競うロボコン世界大会出場 楽しめる場づくりにも力 ユキカゼテクノロジー 鈴木瀬那さん](https://www.nikkei.com/article/DGKKZO66386050Z21C22A1L41000/)」
