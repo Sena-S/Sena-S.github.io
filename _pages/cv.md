@@ -11,54 +11,35 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* Oct. 2026- Technische Universität München (exchange)
+* Apr. 2024 - Hokkaido University
+* Apr. 2021 - Mar. 2024 Ritsumeikan Keisho High School
+* Apr. 2018 - Mar. 2021 Ritsumeikan Keisho Junior High School
 
-Work experience
+Competitions (FIRST® and FIRST® Global)
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* Oct.2025 FIRST® Global Challenge 2025 in Panama City
+  * Mentor of Team Japan
+* Apr.2024 FIRST® Robotics Competition 2024 Hawaii Regional
+  * Member and Mentor of FRC Team 8853(Yukikaze Technology)
+* Oct.2022 FIRST® Global Challenge 2022 in Geneva
+  * Captain of Team Japan
+* Apr.2022 FIRST® Championship 2022 in Houston
+  * Captain of FRC Team 8853(Yukikaze Technology)
+* Mar.2022 FIRST® Robotics Competition 2022 Hawaii Regional
+  * Captain of FRC Team 8853(Yukikaze Technology)
+  * Rookie All Star Award and Regional Finalist
+* May.2019 FIRST® LEGO® League Open International Turkey 2019 in Izmir
+  * Member of Team North Japan
+  * Innovative Solution Award 1st Place and HSBC Special Award
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
-
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
+Activities
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
-
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+* [Yukikaze Technology](https://www.yukikaze.tech/)
+  * 事務局長(2024-)
+* [Global Innovator ACADEMY](https://globalinnovatoracademy.jp/)
+  * ソリューションコース コーチ(2025-)
+* [数理の翼](https://www.npo-tsubasa.jp/)
+  * 参加：[伊計島セミナー2022](https://seminar.npo-tsubasa.jp/island2022/)
+  * スタッフ：[第46回数理の翼夏季セミナー](https://seminar.npo-tsubasa.jp/46/)，[第45回数理の翼夏季セミナー](https://seminar.npo-tsubasa.jp/45/)
+  * 夜ゼミ講師：[数理の翼カフェ2026](https://seminar.npo-tsubasa.jp/cafe2026/)，[数理の翼カフェ2025](https://seminar.npo-tsubasa.jp/cafe2025/)，[数理の翼サロン2024](https://seminar.npo-tsubasa.jp/salon2024/)
