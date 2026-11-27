@@ -11,7 +11,7 @@ Undergraduate student in Applied Physics at Hokkaido University, currently on ex
 
 I am interested in non-trivial phenomena and universal mathematical structures in nature.
 
-## 🔭 Interests
+## Interests
 
 - Topology in Physics
 - Magnetism

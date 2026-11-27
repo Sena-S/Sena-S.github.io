@@ -11,7 +11,7 @@ redirect_from:
 
 Education
 ======
-* Oct. 2026- Technische Universität München (exchange)
+* Oct. 2026- Technical University of Munich (exchange)
 * Apr. 2024 - Hokkaido University
 * Apr. 2021 - Mar. 2024 Ritsumeikan Keisho High School
 * Apr. 2018 - Mar. 2021 Ritsumeikan Keisho Junior High School
