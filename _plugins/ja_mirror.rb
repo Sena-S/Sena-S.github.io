@@ -25,6 +25,10 @@ module Jekyll
         page.data["locale"] = "ja"
         page.data["layout"] ||= (doc.collection.label == "talks" ? "talk" : "single")
         page.data["sitemap"] = true
+        prev_doc = doc.previous_doc
+        next_doc = doc.next_doc
+        page.data["previous"] = { "url" => "/ja#{prev_doc.url}", "title" => prev_doc.data["title"] } if prev_doc
+        page.data["next"] = { "url" => "/ja#{next_doc.url}", "title" => next_doc.data["title"] } if next_doc
         site.pages << page
       end
     end
