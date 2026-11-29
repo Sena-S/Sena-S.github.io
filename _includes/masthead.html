@@ -4,10 +4,11 @@
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav">
         <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg persist {% if page.url == '/' or page.url == '/index.html' %}selected{% endif %}">
-            <a href="{{ base_path }}/">{{ site.title }}</a>
+          <li class="masthead__menu-item masthead__menu-item--lg persist {% if page.url == '/' or page.url == '/index.html' or page.url == '/ja/' %}selected{% endif %}">
+            <a href="{{ base_path }}{{ lang_prefix }}/">{{ site.title }}</a>
           </li>
-          {% for link in site.data.navigation.main %}
+          {% if ui_locale == "ja" %}{% assign nav_links = site.data.navigation.ja %}{% else %}{% assign nav_links = site.data.navigation.main %}{% endif %}
+          {% for link in nav_links %}
             {% if link.url contains 'http' %}
               {% assign domain = '' %}
             {% else %}
@@ -17,6 +18,11 @@
               <a href="{{ domain }}{{ link.url }}">{{ link.title }}</a>
             </li>
           {% endfor %}
+          {% unless page.url contains "404" %}
+          <li class="masthead__menu-item persist lang-switch">
+            {% if ui_locale == "ja" %}<a href="{{ base_path }}{{ alt_lang_url }}" hreflang="en" lang="en">EN</a> / <strong>JA</strong>{% else %}<strong>EN</strong> / <a href="{{ base_path }}{{ alt_lang_url }}" hreflang="ja" lang="ja">JA</a>{% endif %}
+          </li>
+          {% endunless %}
           <li id="theme-toggle" class="masthead__menu-item persist tail">
             <button type="button" aria-label="Toggle color theme"><i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true" title="toggle theme"></i></button>
           </li>

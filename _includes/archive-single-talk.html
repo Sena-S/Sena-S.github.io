@@ -29,15 +29,15 @@
       {% if post.link %}
         <a href="{{ post.link }}">{{ title }}</a> <a href="{{ base_path }}{{ post.url }}" rel="permalink"><i class="fa fa-link" aria-hidden="true" title="permalink"></i><span class="sr-only">Permalink</span></a>
       {% else %}
-        <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a>
+        <a href="{{ base_path }}{{ lang_prefix }}{{ post.url }}" rel="permalink">{{ title }}</a>
       {% endif %}
     </h2>
     {% if post.read_time %}
       <p class="page__meta"><i class="fa fa-clock" aria-hidden="true"></i> {% include read-time.html %}</p>
     {% endif %}
-    {% if post.date %}<p class="page__meta"><i class="fa fa-clock" aria-hidden="true"></i> {{ post.date | date: '%B %d, %Y' }}</p>{% endif %}
-    {% if post.venue %}<p class="archive__item-excerpt" itemprop="description">{{post.type}}, {{ post.venue }}</p>{% endif %}
-    {% if post.slidesurl %}<p class="archive__item-excerpt"><a href="{{ post.slidesurl }}" target="_blank" rel="noopener"><i class="fas fa-file-pdf" aria-hidden="true"></i> Slides</a></p>{% endif %}
+    {% if post.date %}<p class="page__meta"><i class="fa fa-clock" aria-hidden="true"></i> {% include date.html date=post.date %}</p>{% endif %}
+    {% if post.venue %}<p class="archive__item-excerpt" itemprop="description">{% if ui_locale != "ja" %}{{post.type}}, {% endif %}{{ post.venue }}</p>{% endif %}
+    {% if post.slidesurl %}<p class="archive__item-excerpt"><a href="{{ post.slidesurl }}" target="_blank" rel="noopener"><i class="fas fa-file-pdf" aria-hidden="true"></i> {{ site.data.ui-text[ui_locale].slides_label | default: "Slides" }}</a></p>{% endif %}
     {% if post.excerpt %}<div class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify }}</div>{% endif %}
   </article>
 </div>

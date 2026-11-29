@@ -21,3 +21,15 @@
 <meta name="theme-color" content="var(--global-bg-color)"/>
 
 <!-- end custom head snippets -->
+
+{% include base_path %}
+{% unless page.url contains "404" %}
+{% if ui_locale == "ja" %}{% assign en_url = alt_lang_url %}{% assign ja_url = page.url %}{% else %}{% assign en_url = page.url %}{% assign ja_url = alt_lang_url %}{% endif %}
+<link rel="alternate" hreflang="en" href="{{ base_path }}{{ en_url }}"/>
+<link rel="alternate" hreflang="ja" href="{{ base_path }}{{ ja_url }}"/>
+<link rel="alternate" hreflang="x-default" href="{{ base_path }}{{ en_url }}"/>
+{% endunless %}
+<style>
+.lang-switch { white-space: nowrap; }
+.lang-switch strong { font-weight: 700; }
+</style>

@@ -31,9 +31,9 @@ layout: default
             <p class="page__meta"><i class="fa fa-clock" aria-hidden="true"></i> {% include read-time.html %}</p>
           {% endif %}
         {% if page.modified %}
-          <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i>Date:</strong> <time datetime="{{ page.modified | date: "%Y-%m-%d" }}">{{ page.modified | date: "%B %d, %Y" }}</time></p>
+          <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i>{{ site.data.ui-text[ui_locale].talk_date_label | default: "Date:" }}</strong> <time datetime="{{ page.modified | date: "%Y-%m-%d" }}">{% include date.html date=page.modified %}</time></p>
         {% elsif page.date %}
-          <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i>Date:</strong> <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %d, %Y" }}</time></p>
+          <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i>{{ site.data.ui-text[ui_locale].talk_date_label | default: "Date:" }}</strong> <time datetime="{{ page.date | date_to_xmlschema }}">{% include date.html date=page.date %}</time></p>
         {% endif %}
         {% if page.talk_type %}<p>{{page.talk_type}} at {{ page.venue }},  {{page.location}} {% endif %}
 
@@ -49,14 +49,14 @@ layout: default
               <iframe src="{{ slides_preview }}" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="autoplay" loading="lazy" title="Slides"></iframe>
             </div>
           {% endif %}
-          <p><a href="{{ page.slidesurl }}" class="btn" target="_blank" rel="noopener"><i class="fas fa-file-pdf" aria-hidden="true"></i> Slides (PDF)</a></p>
+          <p><a href="{{ page.slidesurl }}" class="btn" target="_blank" rel="noopener"><i class="fas fa-file-pdf" aria-hidden="true"></i> {{ site.data.ui-text[ui_locale].slides_pdf_label | default: "Slides (PDF)" }}</a></p>
         {% endif %}
-        {% if page.link %}<div><a href="{{ page.link }}" class="btn">{{ site.data.ui-text[site.locale].ext_link_label | default: "Direct Link" }}</a></div>{% endif %}
+        {% if page.link %}<div><a href="{{ page.link }}" class="btn">{{ site.data.ui-text[ui_locale].ext_link_label | default: "Direct Link" }}</a></div>{% endif %}
       </section>
 
       <footer class="page__meta">
-        {% if site.data.ui-text[site.locale].meta_label %}
-          <h4 class="page__meta-title">{{ site.data.ui-text[site.locale].meta_label }}</h4>
+        {% if site.data.ui-text[ui_locale].meta_label %}
+          <h4 class="page__meta-title">{{ site.data.ui-text[ui_locale].meta_label }}</h4>
         {% endif %}
         {% include page__taxonomy.html %}
       </footer>
@@ -74,8 +74,8 @@ layout: default
   {% comment %}<!-- only show related on a post page when not disabled -->{% endcomment %}
   {% if page.id and page.related and site.related_posts.size > 0 %}
     <div class="page__related">
-      {% if site.data.ui-text[site.locale].related_label %}
-        <h4 class="page__related-title">{{ site.data.ui-text[site.locale].related_label | default: "You May Also Enjoy" }}</h4>
+      {% if site.data.ui-text[ui_locale].related_label %}
+        <h4 class="page__related-title">{{ site.data.ui-text[ui_locale].related_label | default: "You May Also Enjoy" }}</h4>
       {% endif %}
       <div class="grid__wrapper">
         {% for post in site.related_posts limit:4 %}

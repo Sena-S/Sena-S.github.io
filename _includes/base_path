@@ -3,3 +3,11 @@
 {% else %}
   {% assign base_path = site.github.url %}
 {% endif %}
+{% assign ui_locale = page.locale | default: site.locale %}
+{% if ui_locale == "ja" %}
+  {% assign lang_prefix = "/ja" %}
+  {% assign alt_lang_url = page.url | remove_first: "/ja" %}
+{% else %}
+  {% assign lang_prefix = "" %}
+  {% assign alt_lang_url = page.url | prepend: "/ja" %}
+{% endif %}
