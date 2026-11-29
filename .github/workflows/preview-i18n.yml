@@ -11,7 +11,7 @@ on:
 
 # Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
 permissions:
-  contents: read
+  contents: write
 
 # Allow only one concurrent deployment, skipping runs queued between the run in-progress and latest queued.
 # However, do NOT cancel in-progress runs as we want to allow these production deployments to complete.
@@ -46,8 +46,11 @@ jobs:
         run: bundle exec jekyll build
         env:
           JEKYLL_ENV: production
-      - name: Upload site
-        uses: actions/upload-artifact@v4
-        with:
-          name: site
-          path: _site
+      - name: Push built site to preview branch
+        run: |
+          cd _site
+          git init -q
+          git checkout -q -b i18n-preview
+          git add -A
+          git -c user.name=ci -c user.email=ci@example.com commit -qm "preview build"
+          git push -f -q "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" i18n-preview
