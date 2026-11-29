@@ -17,18 +17,18 @@ locale: ja
 
 競技歴（FIRST® / FIRST® Global）
 ======
-* Oct.2025 FIRST® Global Challenge 2025 in Panama City
+* 2025年10月 FIRST® Global Challenge 2025 in Panama City
   * Mentor of Team Japan
-* Apr.2024 FIRST® Robotics Competition 2024 Hawaii Regional
+* 2024年4月 FIRST® Robotics Competition 2024 Hawaii Regional
   * Member and Mentor of FRC Team 8853(Yukikaze Technology)
-* Oct.2022 FIRST® Global Challenge 2022 in Geneva
+* 2022年10月 FIRST® Global Challenge 2022 in Geneva
   * Captain of Team Japan
-* Apr.2022 FIRST® Championship 2022 in Houston
+* 2022年4月 FIRST® Championship 2022 in Houston
   * Captain of FRC Team 8853(Yukikaze Technology)
-* Mar.2022 FIRST® Robotics Competition 2022 Hawaii Regional
+* 2022年3月 FIRST® Robotics Competition 2022 Hawaii Regional
   * Captain of FRC Team 8853(Yukikaze Technology)
   * Rookie All Star Award and Regional Finalist
-* May.2019 FIRST® LEGO® League Open International Turkey 2019 in Izmir
+* 2019年5月 FIRST® LEGO® League Open International Turkey 2019 in Izmir
   * Member of Team North Japan
   * Innovative Solution Award 1st Place and HSBC Special Award
 
