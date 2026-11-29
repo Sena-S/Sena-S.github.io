@@ -28,3 +28,13 @@ main:
     
 #  - title: "Guide"
 #    url: /markdown/
+
+ja:
+  - title: "発表"
+    url: /ja/talks/
+
+  - title: "CV"
+    url: /ja/cv/
+
+  - title: "ブログ"
+    url: /ja/year-archive/

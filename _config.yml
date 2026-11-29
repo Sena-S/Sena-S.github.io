@@ -82,6 +82,11 @@ author:
   youtube          : # Username
   zhihu            : # Username
 
+# Japanese overrides for the sidebar (used on /ja/ pages)
+author_ja:
+  location         : "ドイツ・ミュンヘン"
+  employer         : "北海道大学"
+
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
   books:
