@@ -46,8 +46,8 @@ Activities
 
 Media
 ======
-* Aug.2026 北海道大学工学部「[北海道大学工学系 服部博太郎・雅子学生海外派遣支援基金授与式を開催](https://www.eng.hokudai.ac.jp/news/?file=16499)」
+* Aug.2026 Department of Engineering, Hokkaido University「[北海道大学工学系 服部博太郎・雅子学生海外派遣支援基金授与式を開催](https://www.eng.hokudai.ac.jp/news/?file=16499)」
 * May.2026 GIA Official note「[【2026コーチ紹介】正解のない問いに向き合う力を。ソリューションコース・鈴木瀬那コーチ](https://note.com/g_i_academy/n/n7770389cda3e)」
 * Apr.2025 GIA Official note「[【コーチ紹介】世界大会を経験！鈴木瀬那コーチがGIAでサポート！](https://note.com/g_i_academy/n/nf002d8c13e9d)」
 * Nov.2022 NIKKEI「[中高生競うロボコン世界大会出場 楽しめる場づくりにも力 ユキカゼテクノロジー 鈴木瀬那さん](https://www.nikkei.com/article/DGKKZO66386050Z21C22A1L41000/)」
-* Jun.2019 立命館CLUB「[鈴木瀬那さん（立命館慶祥中学2年生）が「FIRST LEGO LEAGUE世界大会」で部門別優勝・特別賞受賞](https://www.ritsumei.ac.jp/rclub/mobile/magazine/article.html/?id=181&no=165)」
+* Jun.2019 Ritsumeikan Club「[鈴木瀬那さん（立命館慶祥中学2年生）が「FIRST LEGO LEAGUE世界大会」で部門別優勝・特別賞受賞](https://www.ritsumei.ac.jp/rclub/mobile/magazine/article.html/?id=181&no=165)」
