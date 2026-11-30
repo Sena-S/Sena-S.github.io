@@ -33,12 +33,7 @@
 .lang-switch { white-space: nowrap; display: flex; align-items: center; gap: 0.3em; }
 .lang-switch a, .lang-switch strong { display: inline !important; padding: 0 !important; margin: 0 !important; }
 .lang-switch strong { font-weight: 700; }
-.masthead .snowfall { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
-.masthead__inner-wrap { position: relative; z-index: 1; }
-.masthead .snowfall span { position: absolute; top: -6px; border-radius: 50%; background: #9cc9de; animation-name: snow-fall; animation-timing-function: linear; animation-iteration-count: infinite; }
-html[data-theme="dark"] .masthead .snowfall span { background: #ffffff; }
-@keyframes snow-fall { to { transform: translate(var(--drift, 0), 80px); } }
-.footer-snow { display: flex; align-items: center; gap: 0.8em; margin: 0 0 1em; color: var(--global-text-color-light, #9a9a9a); opacity: 0.7; }
+html[data-theme="dark"] .footer-snow { display: flex; align-items: center; gap: 0.8em; margin: 0 0 1em; color: var(--global-text-color-light, #9a9a9a); opacity: 0.7; }
 .footer-snow::before, .footer-snow::after { content: ""; flex: 1; border-top: 1px solid currentColor; opacity: 0.5; }
 .footer-snow i { font-size: 0.8em; }
 </style>
