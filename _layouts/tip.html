@@ -1,0 +1,61 @@
+---
+layout: default
+---
+
+{% include base_path %}
+{% assign topic = site.data.tips_topics | where: "id", page.topic | first %}
+
+<div id="main" role="main">
+  <div class="sidebar sticky">
+    {% include tips-nav.html %}
+  </div>
+
+  <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
+    <div class="page__inner-wrap">
+      <header>
+        <p class="tips-crumb"><a href="{{ base_path }}{{ lang_prefix }}/tips/">Tips</a>{% if topic %} / {{ topic.name }}{% endif %}</p>
+        <h1 class="page__title" itemprop="headline">{{ page.title }}</h1>
+        {% assign updated = page.last_updated | default: page.date %}
+        {% if updated %}
+          <p class="page__date"><strong><i class="fa fa-fw fa-rotate" aria-hidden="true"></i> {{ site.data.ui-text[ui_locale].last_updated_label | default: "Last updated:" }}</strong> <time datetime="{{ updated | date_to_xmlschema }}">{% include date.html date=updated %}</time></p>
+        {% endif %}
+      </header>
+
+      {% if page.wip %}
+        <p class="notice--info tips-wip"><i class="fa-solid fa-pen" aria-hidden="true"></i> {{ site.data.ui-text[ui_locale].tips_wip | default: "This page is a work in progress and will be updated." }}</p>
+      {% endif %}
+      <section class="page__content" itemprop="text">
+        <aside class="sidebar__right tips-toc" hidden>
+          <nav class="toc">
+            <header><h4 class="nav__title"><i class="fa fa-list" aria-hidden="true"></i> {{ site.data.ui-text[ui_locale].on_this_page | default: "On this page" }}</h4></header>
+            <ul class="toc__menu"></ul>
+          </nav>
+        </aside>
+        {{ content }}
+      </section>
+
+      {% if page.share %}{% include social-share.html %}{% endif %}
+    </div>
+  </article>
+</div>
+
+<script>
+(function () {
+  var content = document.querySelector('.page__content');
+  var aside = content && content.querySelector('.tips-toc');
+  if (!aside) return;
+  var heads = content.querySelectorAll('h2[id], h3[id]');
+  if (heads.length < 2) return;
+  var list = aside.querySelector('.toc__menu');
+  heads.forEach(function (h) {
+    var li = document.createElement('li');
+    if (h.tagName === 'H3') li.style.paddingLeft = '1em';
+    var a = document.createElement('a');
+    a.href = '#' + h.id;
+    a.textContent = h.textContent;
+    li.appendChild(a);
+    list.appendChild(li);
+  });
+  aside.hidden = false;
+})();
+</script>

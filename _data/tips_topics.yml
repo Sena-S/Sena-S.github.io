@@ -1,0 +1,9 @@
+# Tips のテーマ一覧．ここに書いた順でトップページのカードと左の目次が並ぶ．
+# id      : 記事の front matter の `topic:` に書く値
+# name    : 表示名
+# icon    : Font Awesome のクラス名（https://fontawesome.com/search?ic=free）
+# summary : カードに出す一言（空欄なら表示しない）
+- id: exchange
+  name: 交換留学
+  icon: fa-solid fa-plane
+  summary:
