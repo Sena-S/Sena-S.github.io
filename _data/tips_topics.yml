@@ -7,3 +7,8 @@
   name: 交換留学
   icon: fa-solid fa-plane
   summary:
+
+- id: contest
+  name: 中高生向けコンテスト
+  icon: fa-solid fa-trophy
+  summary:
