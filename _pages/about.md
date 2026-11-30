@@ -11,6 +11,10 @@ Undergraduate student in Applied Physics at Hokkaido University, currently on ex
 
 I am interested in non-trivial phenomena and universal mathematical structures in nature.
 
+## News
+
+- 2026/11/30 Launched this website.
+
 ## Interests
 
 - Topology in Physics
