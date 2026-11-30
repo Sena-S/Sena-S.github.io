@@ -388,3 +388,5 @@ ja:
   last_updated_label         : "最終更新:"
   on_this_page               : "このページの内容"
   tips_pages                 : "ページ"
+  tips_wip                   : "この記事は書きかけです．順次更新していきます．"
+  tips_wip_badge             : "更新中"

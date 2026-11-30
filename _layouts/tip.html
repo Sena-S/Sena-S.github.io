@@ -21,6 +21,9 @@ layout: default
         {% endif %}
       </header>
 
+      {% if page.wip %}
+        <p class="notice--info tips-wip"><i class="fa-solid fa-pen" aria-hidden="true"></i> {{ site.data.ui-text[ui_locale].tips_wip | default: "This page is a work in progress and will be updated." }}</p>
+      {% endif %}
       <section class="page__content" itemprop="text">
         <aside class="sidebar__right tips-toc" hidden>
           <nav class="toc">

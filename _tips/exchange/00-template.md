@@ -3,6 +3,7 @@ title: "（記事タイトル）"
 topic: exchange
 order: 1
 last_updated: 2026-11-30
+published: false
 ---
 
 <!--
