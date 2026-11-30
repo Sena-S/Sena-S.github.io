@@ -1,0 +1,17 @@
+{% include base_path %}
+<div class="tips-grid">
+{% for topic in site.data.tips_topics %}
+  {% assign items = site.tips | where: "topic", topic.id | sort: "order" %}
+  <section class="tips-card">
+    <h2 class="tips-card__title"><i class="{{ topic.icon }} fa-fw" aria-hidden="true"></i> {{ topic.name }}</h2>
+    {% if topic.summary %}<p class="tips-card__summary">{{ topic.summary }}</p>{% endif %}
+    {% assign latest = items | sort: "last_updated" | last %}
+    <p class="tips-card__meta">{{ items.size }} {{ site.data.ui-text[ui_locale].tips_pages | default: "pages" }}{% if latest.last_updated %} · {{ site.data.ui-text[ui_locale].last_updated_label | default: "Last updated:" }} {% include date.html date=latest.last_updated %}{% endif %}</p>
+    <ul>
+    {% for item in items %}
+      <li><a href="{{ base_path }}{{ lang_prefix }}{{ item.url }}">{{ item.title }}</a></li>
+    {% endfor %}
+    </ul>
+  </section>
+{% endfor %}
+</div>

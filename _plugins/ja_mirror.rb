@@ -9,6 +9,7 @@ module Jekyll
     def generate(site)
       docs = []
       docs.concat(site.collections["talks"].docs) if site.collections["talks"]
+      docs.concat(site.collections["tips"].docs) if site.collections["tips"]
       docs.concat(site.posts.docs)
 
       docs.each do |doc|
@@ -23,7 +24,7 @@ module Jekyll
         page.data.merge!(doc.data.reject { |k, _| %w[permalink excerpt].include?(k) })
         page.data["permalink"] = url
         page.data["locale"] = "ja"
-        page.data["layout"] ||= (doc.collection.label == "talks" ? "talk" : "single")
+        page.data["layout"] ||= { "talks" => "talk", "tips" => "tip" }.fetch(doc.collection.label, "single")
         page.data["sitemap"] = true
         prev_doc = doc.previous_doc
         next_doc = doc.next_doc

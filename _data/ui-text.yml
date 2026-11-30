@@ -385,3 +385,6 @@ ja:
   slides_pdf_label           : "スライド（PDF）"
   last_updated               : "最終更新"
   follow_button              : "フォロー"
+  last_updated_label         : "最終更新:"
+  on_this_page               : "このページの内容"
+  tips_pages                 : "ページ"

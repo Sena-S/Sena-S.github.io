@@ -36,4 +36,12 @@
 html[data-theme="dark"] .footer-snow { display: flex; align-items: center; gap: 0.8em; margin: 0 0 1em; color: var(--global-text-color-light, #9a9a9a); opacity: 0.7; }
 .footer-snow::before, .footer-snow::after { content: ""; flex: 1; border-top: 1px solid currentColor; opacity: 0.5; }
 .footer-snow i { font-size: 0.8em; }
+.tips-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(15em, 1fr)); gap: 1em; margin-top: 1em; }
+.tips-card { border: 1px solid var(--global-border-color, #666); border-radius: 8px; padding: 0.8em 1em; }
+.tips-card__title { margin: 0 0 0.3em; font-size: 1.1em; border: 0; }
+.tips-card__summary { margin: 0 0 0.3em; font-size: 0.85em; }
+.tips-card__meta { margin: 0 0 0.4em; font-size: 0.75em; opacity: 0.75; }
+.tips-card ul { margin: 0; padding-left: 1.1em; font-size: 0.9em; }
+.tips-crumb { margin: 0 0 0.3em; font-size: 0.8em; opacity: 0.8; }
+.tips-nav a.active { font-weight: 700; }
 </style>

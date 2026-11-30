@@ -25,6 +25,9 @@ main:
 
   - title: "Blog"
     url: /year-archive/
+
+  - title: "Tips"
+    url: /tips/
     
 #  - title: "Guide"
 #    url: /markdown/
@@ -38,3 +41,6 @@ ja:
 
   - title: "Blog"
     url: /ja/year-archive/
+
+  - title: "Tips"
+    url: /ja/tips/
