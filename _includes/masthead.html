@@ -1,5 +1,6 @@
 {% include base_path %}
 <div class="masthead">
+  <div class="snowfall" aria-hidden="true"></div>
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav">
@@ -33,3 +34,25 @@
     </div>
   </div>
 </div>
+<script>
+(function () {
+  var box = document.querySelector('.masthead .snowfall');
+  if (!box) return;
+  var force = /[?&]snow(=1)?(&|$)/.test(location.search);
+  var m = new Date().getMonth();
+  var winter = (m === 11 || m === 0 || m === 1);
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!(winter || force) || calm) return;
+  for (var i = 0; i < 14; i++) {
+    var f = document.createElement('span');
+    var size = 2 + Math.random() * 2.5;
+    f.style.left = (Math.random() * 100) + '%';
+    f.style.width = f.style.height = size + 'px';
+    f.style.opacity = (0.35 + Math.random() * 0.35).toFixed(2);
+    f.style.animationDuration = (9 + Math.random() * 9).toFixed(1) + 's';
+    f.style.animationDelay = (-Math.random() * 18).toFixed(1) + 's';
+    f.style.setProperty('--drift', ((Math.random() * 2 - 1) * 14).toFixed(0) + 'px');
+    box.appendChild(f);
+  }
+})();
+</script>
