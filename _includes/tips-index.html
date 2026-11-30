@@ -6,7 +6,7 @@
     <h2 class="tips-card__title"><i class="{{ topic.icon }} fa-fw" aria-hidden="true"></i> {{ topic.name }}</h2>
     {% if topic.summary %}<p class="tips-card__summary">{{ topic.summary }}</p>{% endif %}
     {% assign latest = items | sort: "last_updated" | last %}
-    <p class="tips-card__meta">{{ items.size }} {{ site.data.ui-text[ui_locale].tips_pages | default: "pages" }}{% if latest.last_updated %} · {{ site.data.ui-text[ui_locale].last_updated_label | default: "Last updated:" }} {% include date.html date=latest.last_updated %}{% endif %}</p>
+    <p class="tips-card__meta">{{ items.size }} {% if ui_locale == "ja" %}{{ site.data.ui-text.ja.tips_pages }}{% elsif items.size == 1 %}page{% else %}pages{% endif %}{% if latest.last_updated %} · {{ site.data.ui-text[ui_locale].last_updated_label | default: "Last updated:" }} {% include date.html date=latest.last_updated %}{% endif %}</p>
     <ul>
     {% for item in items %}
       <li><a href="{{ base_path }}{{ lang_prefix }}{{ item.url }}">{{ item.title }}</a></li>
