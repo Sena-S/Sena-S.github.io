@@ -17,3 +17,8 @@
   name: 大学生向けイベント
   icon: fa-solid fa-users
   summary:
+
+- id: teacher
+  name: 教職課程
+  icon: fa-solid fa-chalkboard-user
+  summary:
