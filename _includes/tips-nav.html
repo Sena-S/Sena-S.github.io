@@ -15,5 +15,7 @@
     </li>
     {% endif %}
   {% endfor %}
+    {% assign links_url = lang_prefix | append: "/tips/links/" %}
+    <li class="tips-nav__links"><a href="{{ base_path }}{{ links_url }}"{% if links_url == page.url %} class="active"{% endif %}><i class="fa-solid fa-link fa-fw" aria-hidden="true"></i> Useful links</a></li>
   </ul>
 </nav>
