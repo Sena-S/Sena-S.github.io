@@ -3,9 +3,13 @@
 # name    : 表示名
 # icon    : Font Awesome のクラス名（https://fontawesome.com/search?ic=free）
 # summary : カードに出す一言（空欄なら表示しない）
-- id: exchange
-  name: 交換留学
+- id: exchange  name: 交換留学
   icon: fa-solid fa-plane
+  summary:
+
+- id: teacher
+  name: 教職課程
+  icon: fa-solid fa-chalkboard-user
   summary:
 
 - id: contest
@@ -18,7 +22,7 @@
   icon: fa-solid fa-users
   summary:
 
-- id: teacher
-  name: 教職課程
-  icon: fa-solid fa-chalkboard-user
+- id: links
+  name: Useful links
+  icon: fa-solid fa-link
   summary:
