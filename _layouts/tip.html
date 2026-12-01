@@ -7,7 +7,10 @@ layout: default
 
 <div id="main" role="main">
   <div class="sidebar sticky">
-    {% include tips-nav.html %}
+    <details class="tips-nav-toggle">
+      <summary>Tips</summary>
+      {% include tips-nav.html %}
+    </details>
   </div>
 
   <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
@@ -40,6 +43,11 @@ layout: default
 </div>
 
 <script>
+  (function () {
+    var d = document.querySelector(".tips-nav-toggle");
+    if (d && window.matchMedia("(min-width: 1024px)").matches) d.open = true;
+  })();
+
 (function () {
   var content = document.querySelector('.page__content');
   var aside = content && content.querySelector('.tips-toc');

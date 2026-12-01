@@ -6,7 +6,7 @@ last_updated: 2026-12-01
 wip: true
 ---
 
-筆者が実際に履修した時間割です．紫色のコマが教職関係の科目です．曜日と時限が決まっていない集中講義は，表の下に書いています．履修した科目の一部は省略しています．
+筆者が実際に履修した時間割です．紫色のコマが教職関係の科目です．曜日と時限が決まっていない集中講義は，表の下に書いています．
 
 教職に関する科目の多くは1限か5限に開講されています．工学部の必修科目は2〜4限に入ることが多いので，その前後のコマに教職科目を入れていく形になりました．
 
@@ -35,7 +35,7 @@ wip: true
 <tr><th class="period">2</th><td>線形代数学II</td><td>統計学</td><td>物理学II</td><td>地球惑星科学II</td><td>フランス語演習</td></tr>
 <tr><th class="period">3</th><td class="empty"></td><td>微分積分学II</td><td class="empty"></td><td>経営戦略入門</td><td>化学II</td></tr>
 <tr><th class="period">4</th><td class="empty"></td><td>フランス語II</td><td class="empty"></td><td class="kyoshoku">体育学B</td><td>フランス語II</td></tr>
-<tr><th class="period">5</th><td class="kyoshoku">教授学入門</td><td>大学と社会</td><td class="empty"></td><td class="empty"></td><td class="empty"></td></tr>
+<tr><th class="period">5</th><td>教授学入門</td><td>大学と社会</td><td class="empty"></td><td class="empty"></td><td class="empty"></td></tr>
 </tbody></table></div>
 
 ## 2年生
