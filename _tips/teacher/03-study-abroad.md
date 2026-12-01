@@ -1,7 +1,7 @@
 ---
 title: "留学との両立"
 topic: teacher
-order: 3
+order: 5
 last_updated: 2026-12-01
 wip: true
 ---

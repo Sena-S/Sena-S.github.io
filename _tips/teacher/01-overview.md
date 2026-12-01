@@ -27,4 +27,4 @@ wip: true
 
 結果的に，筆者は交換留学で1年留年することになったので，その1年を使って残りの科目を履修する予定です．留学との両立については，[留学との両立](/ja/tips/teacher/03-study-abroad/)にまとめています．
 
-時期ごとの流れは，[全体スケジュール](/ja/tips/teacher/02-schedule/)を見てください．
+必要な科目の一覧は[必要な科目](/ja/tips/teacher/04-courses/)に，実際の時間割は[時間割](/ja/tips/teacher/05-timetable/)に，時期ごとの流れは[全体スケジュール](/ja/tips/teacher/02-schedule/)にまとめています．
