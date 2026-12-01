@@ -54,4 +54,4 @@ wip: true
 - 2026年8月下旬：工学部の教務課で単位互換の説明を受ける．申請は帰国後．
 - 2026年9月下旬：ミュンヘンの住民登録の予約を日本にいるうちに取る．
 
-到着後の手続きと留学中のことは，別の記事でまとめる予定です．
+到着後の手続きは[到着後の手続き](/ja/tips/exchange/02-arrival/)に，住まいは[住まい](/ja/tips/exchange/03-housing/)に，授業と単位互換は[TUMでの授業と単位互換](/ja/tips/exchange/04-courses/)に，お金のことは[奨学金と費用](/ja/tips/exchange/05-money/)に，語学試験は[語学試験](/ja/tips/exchange/06-language/)にまとめています．
