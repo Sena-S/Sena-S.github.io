@@ -12,3 +12,8 @@
   name: 中高生向けイベント
   icon: fa-solid fa-trophy
   summary:
+
+- id: university
+  name: 大学生向けイベント
+  icon: fa-solid fa-users
+  summary:
