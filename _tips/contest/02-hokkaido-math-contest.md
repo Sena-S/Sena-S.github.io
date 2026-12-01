@@ -1,7 +1,7 @@
 ---
 title: "北海道高等学校数学コンテスト"
 topic: contest
-order: 2
+order: 3
 last_updated: 2026-12-01
 ---
 

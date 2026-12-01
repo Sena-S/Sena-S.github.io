@@ -1,7 +1,7 @@
 ---
 title: "科学の甲子園"
 topic: contest
-order: 1
+order: 2
 last_updated: 2026-12-01
 ---
 
