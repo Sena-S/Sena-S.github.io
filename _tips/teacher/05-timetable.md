@@ -6,7 +6,7 @@ last_updated: 2026-12-01
 wip: true
 ---
 
-筆者が実際に履修した時間割です．紫色のコマが教職関係の科目です．曜日と時限が決まっていない集中講義は，表の下に書いています．
+筆者が実際に履修した時間割です．紫色のコマが教職関係の科目です．薄い紫色のコマは，教職の科目ではありませんが，免許の取得に必要な全学教育科目（選択必修）です．曜日と時限が決まっていない集中講義は，表の下に書いています．
 
 教職に関する科目の多くは1限か5限に開講されています．工学部の必修科目は2〜4限に入ることが多いので，その前後のコマに教職科目を入れていく形になりました．
 
@@ -21,7 +21,7 @@ wip: true
 <p class="timetable-caption">2024年度 1学期（1年生）</p>
 <div class="timetable-wrap"><table class="timetable">
 <thead><tr><th class="period"></th><th>月</th><th>火</th><th>水</th><th>木</th><th>金</th></tr></thead><tbody>
-<tr><th class="period">1</th><td class="empty"></td><td class="kyoshoku">日本国憲法</td><td>化学I</td><td>現代生物科学への誘い（春）</td><td>情報学I</td></tr>
+<tr><th class="period">1</th><td class="empty"></td><td class="menkyo">日本国憲法</td><td>化学I</td><td>現代生物科学への誘い（春）</td><td>情報学I</td></tr>
 <tr><th class="period">2</th><td class="empty"></td><td>生物学I</td><td>物理学I</td><td>地球惑星科学I</td><td>英語I</td></tr>
 <tr><th class="period">3</th><td>微分積分学I</td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td>線形代数学I</td></tr>
 <tr><th class="period">4</th><td class="empty"></td><td>フランス語II</td><td>英語II</td><td>自然科学実験</td><td>フランス語I</td></tr>
@@ -34,7 +34,7 @@ wip: true
 <tr><th class="period">1</th><td class="empty"></td><td class="kyoshoku">教職入門</td><td class="empty"></td><td class="empty"></td><td class="empty"></td></tr>
 <tr><th class="period">2</th><td>線形代数学II</td><td>統計学</td><td>物理学II</td><td>地球惑星科学II</td><td>フランス語演習</td></tr>
 <tr><th class="period">3</th><td class="empty"></td><td>微分積分学II</td><td class="empty"></td><td>経営戦略入門</td><td>化学II</td></tr>
-<tr><th class="period">4</th><td class="empty"></td><td>フランス語II</td><td class="empty"></td><td class="kyoshoku">体育学B</td><td>フランス語II</td></tr>
+<tr><th class="period">4</th><td class="empty"></td><td>フランス語II</td><td class="empty"></td><td class="menkyo">体育学B</td><td>フランス語II</td></tr>
 <tr><th class="period">5</th><td>教授学入門</td><td>大学と社会</td><td class="empty"></td><td class="empty"></td><td class="empty"></td></tr>
 </tbody></table></div>
 
