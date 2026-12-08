@@ -1,7 +1,7 @@
 ---
 title: "奨学金と費用"
 topic: exchange
-order: 4
+order: 5
 last_updated: 2026-12-01
 wip: true
 ---

@@ -54,4 +54,4 @@ wip: true
 - 2026年8月下旬：工学部の教務課で単位互換の説明を受ける．申請は帰国後．
 - 2026年9月下旬：ミュンヘンの住民登録の予約を日本にいるうちに取る．
 
-到着後の手続きは[到着後の手続き](/ja/tips/exchange/02-arrival/)に，住居は[住居](/ja/tips/exchange/03-housing/)に，お金のことは[奨学金と費用](/ja/tips/exchange/05-money/)にまとめています．
+到着後の手続きは[到着後の手続き](/ja/tips/exchange/02-arrival/)に，滞在許可は[滞在許可](/ja/tips/exchange/03-residence-permit/)に，住居は[住居](/ja/tips/exchange/03-housing/)に，お金のことは[奨学金と費用](/ja/tips/exchange/05-money/)にまとめています．
